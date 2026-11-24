@@ -249,6 +249,14 @@ const ARTWORKS: Artwork[] = [
     size: "8 x 8 inches",
     price: "Rs 349 INR",
     imageUrl: "https://www.image2url.com/r2/default/images/1794827646511-86f5eca7-98c5-45c5-805b-6cc03bb37197.jpeg"
+  },
+    {
+    id: 27,
+    title: "Kashi Nagri",
+    medium: "Acrylic on Canvas",
+    size: "8 x 8 inches",
+    price: "Rs 379 INR",
+    imageUrl: "https://www.image2url.com/r2/default/images/1795506240016-7d3c5d1f-63ad-443a-9681-18dc2a3b5066.jpeg"
   }
 ];
 
