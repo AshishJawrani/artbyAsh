@@ -231,7 +231,7 @@ const ARTWORKS: Artwork[] = [
     title: "Cuppa Coffee",
     medium: "Acrylic on Canvas",
     size: "8 x 10 inches",
-    price: "Rs 329 INR",
+    price: "Rs 319 INR",
     imageUrl: "https://www.image2url.com/r2/default/images/1792740617124-a533d964-237a-4be1-8a19-47d3f4f536aa.jpeg"
   },
     {
@@ -239,7 +239,7 @@ const ARTWORKS: Artwork[] = [
     title: "Sips of Abstraction",
     medium: "Acrylic on Canvas",
     size: "10 x 12 inches",
-    price: "Rs 479 INR",
+    price: "Rs 449 INR",
     imageUrl: "https://www.image2url.com/r2/default/images/1792914134294-2bb5d82c-861a-4aa1-ad82-6a24f14dd132.jpeg"
   },
     {
@@ -257,6 +257,14 @@ const ARTWORKS: Artwork[] = [
     size: "8 x 8 inches",
     price: "Rs 379 INR",
     imageUrl: "https://www.image2url.com/r2/default/images/1795506240016-7d3c5d1f-63ad-443a-9681-18dc2a3b5066.jpeg"
+  },
+    {
+    id: 28,
+    title: "Doorway to Hope",
+    medium: "Acrylic on Canvas",
+    size: "8 x 10 inches",
+    price: "Rs 399 INR",
+    imageUrl: "https://www.image2url.com/r2/default/images/1795944508998-f2d54e37-3696-4082-adca-b8d7ef8bb142.jpeg"
   }
 ];
 
