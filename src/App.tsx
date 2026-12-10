@@ -265,6 +265,14 @@ const ARTWORKS: Artwork[] = [
     size: "8 x 10 inches",
     price: "Rs 399 INR",
     imageUrl: "https://www.image2url.com/r2/default/images/1795944508998-f2d54e37-3696-4082-adca-b8d7ef8bb142.jpeg"
+  },
+    {
+    id: 29,
+    title: "A Glass of Dreams",
+    medium: "Acrylic on Canvas",
+    size: "10 x 12 inches",
+    price: "Rs 429 INR",
+    imageUrl: "https://www.image2url.com/r2/default/images/1796927209305-d6e990e8-5e81-4e40-9582-ae10019b5403.jpeg"
   }
 ];
 
