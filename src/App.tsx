@@ -105,7 +105,7 @@ const ARTWORKS: Artwork[] = [
     title: "Rangilo Kanha",
     medium: "Acrylic on Canvas",
     size: "10 x 12 inches",
-    price: "Rs 719 INR",
+    price: "Rs 549 INR",
     imageUrl: "https://www.image2url.com/r2/default/images/1787832322116-efd25946-f769-4271-9df7-9feddfb2c221.jpeg"
   },
   {
@@ -131,7 +131,7 @@ const ARTWORKS: Artwork[] = [
     title: "Mangal Gajanan",
     medium: "Acrylic on Canvas",
     size: "8 inches",
-    price: "Rs 549 INR",
+    price: "Rs 449 INR",
     imageUrl: "https://www.image2url.com/r2/default/images/1787831676599-bc068dab-b176-41f3-9a71-b4bdc9b7932a.jpeg"
   },
   {
@@ -149,7 +149,8 @@ const ARTWORKS: Artwork[] = [
     medium: "Acrylic on Canvas",
     size: "6 inches",
     price: "Rs 299 INR",
-    imageUrl: "https://www.image2url.com/r2/default/images/1776843742125-ce615d0b-7b5d-4a1d-9eec-a56a6d6993db.jpeg"
+    imageUrl: "https://www.image2url.com/r2/default/images/1776843742125-ce615d0b-7b5d-4a1d-9eec-a56a6d6993db.jpeg",
+    isSoldOut: true
   },
   {
     id: 15,
@@ -216,7 +217,8 @@ const ARTWORKS: Artwork[] = [
     medium: "Acrylic on Canvas",
     size: "8 x 8 inches",
     price: "Rs 399 INR",
-    imageUrl: "https://www.image2url.com/r2/default/images/1785743879178-71017ee6-2287-4583-9b84-c5eb751d0bad.jpeg"
+    imageUrl: "https://www.image2url.com/r2/default/images/1785743879178-71017ee6-2287-4583-9b84-c5eb751d0bad.jpeg",
+    isSoldOut: true
   },
   {
     id: 23,
@@ -232,7 +234,8 @@ const ARTWORKS: Artwork[] = [
     medium: "Acrylic on Canvas",
     size: "8 x 10 inches",
     price: "Rs 319 INR",
-    imageUrl: "https://www.image2url.com/r2/default/images/1792740617124-a533d964-237a-4be1-8a19-47d3f4f536aa.jpeg"
+    imageUrl: "https://www.image2url.com/r2/default/images/1792740617124-a533d964-237a-4be1-8a19-47d3f4f536aa.jpeg",
+    isSoldOut: true
   },
     {
     id: 25,
@@ -240,7 +243,8 @@ const ARTWORKS: Artwork[] = [
     medium: "Acrylic on Canvas",
     size: "10 x 12 inches",
     price: "Rs 449 INR",
-    imageUrl: "https://www.image2url.com/r2/default/images/1792914134294-2bb5d82c-861a-4aa1-ad82-6a24f14dd132.jpeg"
+    imageUrl: "https://www.image2url.com/r2/default/images/1792914134294-2bb5d82c-861a-4aa1-ad82-6a24f14dd132.jpeg",
+    isSoldOut: true
   },
     {
     id: 26,
@@ -264,7 +268,8 @@ const ARTWORKS: Artwork[] = [
     medium: "Acrylic on Canvas",
     size: "8 x 10 inches",
     price: "Rs 399 INR",
-    imageUrl: "https://www.image2url.com/r2/default/images/1795944508998-f2d54e37-3696-4082-adca-b8d7ef8bb142.jpeg"
+    imageUrl: "https://www.image2url.com/r2/default/images/1795944508998-f2d54e37-3696-4082-adca-b8d7ef8bb142.jpeg",
+    isSoldOut: true
   },
     {
     id: 29,
