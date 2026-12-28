@@ -132,7 +132,8 @@ const ARTWORKS: Artwork[] = [
     medium: "Acrylic on Canvas",
     size: "8 inches",
     price: "Rs 449 INR",
-    imageUrl: "https://www.image2url.com/r2/default/images/1787831676599-bc068dab-b176-41f3-9a71-b4bdc9b7932a.jpeg"
+    imageUrl: "https://www.image2url.com/r2/default/images/1787831676599-bc068dab-b176-41f3-9a71-b4bdc9b7932a.jpeg",
+    isSoldOut: true
   },
   {
     id: 13,
@@ -278,6 +279,14 @@ const ARTWORKS: Artwork[] = [
     size: "10 x 12 inches",
     price: "Rs 429 INR",
     imageUrl: "https://www.image2url.com/r2/default/images/1796927209305-d6e990e8-5e81-4e40-9582-ae10019b5403.jpeg"
+  },
+    {
+    id: 30,
+    title: "Lit by Life",
+    medium: "Acrylic on Canvas",
+    size: "8 x 10 inches",
+    price: "Rs 379 INR",
+    imageUrl: "https://www.image2url.com/r2/default/images/1798445032977-68378a85-99df-441d-955e-0727fe40ca7e.jpeg"
   }
 ];
 
