@@ -90,7 +90,7 @@ const ARTWORKS: Artwork[] = [
     medium: "Acrylic on Canvas",
     size: "10 x 12 inches",
     price: "Rs 699 INR",
-    imageUrl: "https://www.image2url.com/r2/default/images/1787832602467-4eafa5b0-9085-4dde-8e86-1f47589930ba.jpeg"
+    imageUrl: "https://www.image2url.com/r2/default/images/1798615253203-4ade18a4-aebd-452f-84b0-87fb620ebc26.jpeg"
   },
   {
     id: 8,
